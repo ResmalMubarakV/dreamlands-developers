@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dreamlandsdevelopers.com/sitemap.xml
