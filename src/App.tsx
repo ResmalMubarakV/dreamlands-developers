@@ -11,6 +11,9 @@ import { ProcessSection } from "./components/ProcessSection";
 import { ContactSection } from "./components/ContactSection";
 import { Footer } from "./components/Footer";
 import { FloatingWhatsAppButton } from "./components/FloatingWhatsAppButton";
+import { UnderConstruction } from "./components/UnderConstruction";
+
+const IS_UNDER_CONSTRUCTION = true;
 
 gsap.registerPlugin(ScrollTrigger);
 ScrollTrigger.config({ ignoreMobileResize: true });
@@ -19,6 +22,8 @@ export function App() {
   const [selectedInterest, setSelectedInterest] = useState("");
 
   useEffect(() => {
+    if (IS_UNDER_CONSTRUCTION) return;
+
     const lenis = new Lenis({
       lerp: 0.065,
       smoothWheel: true,
@@ -59,6 +64,10 @@ export function App() {
       lenis.destroy();
     };
   }, []);
+
+  if (IS_UNDER_CONSTRUCTION) {
+    return <UnderConstruction />;
+  }
 
   return (
     <div className="min-h-screen bg-[#FFFFFF] text-[#0F241B] overflow-x-hidden">
