@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #FFFFFF;
+    color: #0F241B;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+.biophilic-aura {
+  background-color: #FFFFFF;
+  background-image:
+    radial-gradient(circle at 72% 35%, rgba(82, 183, 136, 0.14), transparent 55%),
+    radial-gradient(circle at 20% 80%, rgba(235, 247, 240, 0.9), transparent 60%);
+}
+
+.biophilic-aura-sage {
+  background-color: #F3FAF6;
+  background-image:
+    radial-gradient(circle at 80% 20%, rgba(82, 183, 136, 0.1), transparent 52%),
+    radial-gradient(circle at 12% 85%, rgba(255, 255, 255, 0.85), transparent 55%);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3FAF6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(64, 145, 108, 0.55);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1B4332;
+}
