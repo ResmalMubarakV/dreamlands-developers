@@ -10,7 +10,7 @@ export function AboutSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pb-[clamp(2.5rem,6vw,5.5rem)]">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-end mb-10 sm:mb-12">
           <div className="lg:col-span-7 space-y-3">
-            <span className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-[#2D6A4F]">
+            <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[#1B4332]">
               01 / About Us
             </span>
             <SplitLineHeading
@@ -21,7 +21,7 @@ export function AboutSection() {
           </div>
 
           <div className="lg:col-span-5">
-            <p className="text-[clamp(0.95rem,1.05vw,1.1rem)] leading-relaxed text-[#0F241B]/75">
+            <p className="text-[clamp(0.95rem,1.05vw,1.1rem)] leading-relaxed text-[#0F241B]/85">
               <strong className="font-semibold text-[#0F241B]">{CONTACT_INFO.company}</strong>{" "}
               delivers secure, well-planned gated residential plots equipped with 7m wide tar roads,
               KSEB &amp; water connections, proper drainage, and solar street lights—alongside
@@ -39,13 +39,13 @@ export function AboutSection() {
               }`}
             >
               <div>
-                <span className="block font-mono text-[10.5px] font-medium uppercase tracking-[0.16em] text-[#2D6A4F] pb-3.5 sm:pb-4 mb-4 sm:mb-5 border-b border-[#1B4332]/12">
+                <span className="block font-mono text-[10.5px] font-semibold uppercase tracking-[0.16em] text-[#1B4332] pb-3.5 sm:pb-4 mb-4 sm:mb-5 border-b border-[#1B4332]/12">
                   {item.code}
                 </span>
                 <h3 className="font-serif text-xl sm:text-2xl font-medium text-[#0F241B] mb-2.5 sm:mb-3">
                   {item.title}
                 </h3>
-                <p className="text-[clamp(0.95rem,1.05vw,1.1rem)] leading-relaxed text-[#0F241B]/75">
+                <p className="text-[clamp(0.95rem,1.05vw,1.1rem)] leading-relaxed text-[#0F241B]/85">
                   {item.detail}
                 </p>
               </div>

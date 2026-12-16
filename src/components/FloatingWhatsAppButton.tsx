@@ -5,7 +5,7 @@ export function FloatingWhatsAppButton() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat on WhatsApp with Dreamland Developers"
-      className="fixed bottom-16 right-4 sm:bottom-14 sm:right-7 z-50 bg-[#1FA855] hover:bg-[#198F47] text-white p-3.5 sm:px-4 sm:py-3 rounded-full shadow-[0_10px_25px_rgba(31,168,85,0.35)] flex items-center gap-2 transition-transform hover:scale-105"
+      className="fixed bottom-16 right-4 sm:bottom-14 sm:right-7 z-50 bg-[#157A3D] hover:bg-[#126633] text-white p-3.5 sm:px-4 sm:py-3 rounded-full shadow-[0_10px_25px_rgba(21,122,61,0.35)] flex items-center gap-2 transition-transform hover:scale-105"
     >
       <svg
         viewBox="0 0 32 32"

@@ -11,7 +11,7 @@ export function ProcessSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 sm:mb-12">
           <div className="space-y-3">
-            <span className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-[#2D6A4F]">
+            <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[#1B4332]">
               04 / Simple Buying &amp; Building Process
             </span>
             <SplitLineHeading
@@ -20,7 +20,7 @@ export function ProcessSection() {
               className="font-serif text-[clamp(1.6rem,3.5vw,2.85rem)] font-medium leading-[1.15] text-[#0F241B]"
             />
           </div>
-          <span className="font-mono text-[10.5px] font-medium uppercase tracking-[0.16em] text-[#2D6A4F]">
+          <span className="font-mono text-[10.5px] font-semibold uppercase tracking-[0.16em] text-[#1B4332]">
             CLEAR &amp; GUIDED PROCESS
           </span>
         </div>
@@ -40,7 +40,7 @@ export function ProcessSection() {
                   <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[#163828] font-mono text-xs font-medium text-white">
                     {stage.step}
                   </span>
-                  <span className="font-mono text-[10px] font-medium uppercase tracking-[0.14em] text-[#2D6A4F]">
+                  <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em] text-[#1B4332]">
                     STEP {stage.step}
                   </span>
                 </div>
@@ -49,7 +49,7 @@ export function ProcessSection() {
                   {stage.title}
                 </h3>
 
-                <p className="text-[clamp(0.95rem,1.05vw,1.1rem)] leading-relaxed text-[#0F241B]/75">
+                <p className="text-[clamp(0.95rem,1.05vw,1.1rem)] leading-relaxed text-[#0F241B]/85">
                   {stage.summary}
                 </p>
               </div>

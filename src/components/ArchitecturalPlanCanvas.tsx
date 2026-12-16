@@ -638,7 +638,7 @@ export function ArchitecturalPlanCanvas({
     <canvas
       ref={canvasRef}
       className="h-full w-full block"
-      aria-label="Interactive master plot layout to modern villa construction animation"
+      aria-hidden="true"
     />
   );
 }

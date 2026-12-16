@@ -70,7 +70,7 @@ export function ContactSection({ selectedInterest }: ContactSectionProps) {
           {/* Palakkad Office & Tightly Aligned Contact Stack */}
           <div className="lg:col-span-5 space-y-6">
             <div className="space-y-3">
-              <span className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-[#2D6A4F]">
+              <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[#1B4332]">
                 05 / Contact &amp; Direct WhatsApp Desk
               </span>
               <SplitLineHeading
@@ -78,7 +78,7 @@ export function ContactSection({ selectedInterest }: ContactSectionProps) {
                 lines={["Visit Our Office or", "Chat Directly on WhatsApp."]}
                 className="font-serif text-[clamp(1.6rem,3.5vw,2.85rem)] font-medium leading-[1.15] text-[#0F241B]"
               />
-              <p className="text-[clamp(0.95rem,1.05vw,1.1rem)] leading-relaxed text-[#0F241B]/75">
+              <p className="text-[clamp(0.95rem,1.05vw,1.1rem)] leading-relaxed text-[#0F241B]/85">
                 Connect with{" "}
                 <strong className="font-semibold text-[#0F241B]">{CONTACT_INFO.company}</strong>{" "}
                 for plot visits, loan guidance, and home construction enquiries.
@@ -87,7 +87,7 @@ export function ContactSection({ selectedInterest }: ContactSectionProps) {
 
             <div className="rounded-xl sm:rounded-2xl border border-[#1B4332]/12 bg-[#FFFFFF] p-5 sm:p-6 space-y-4 shadow-[0_12px_34px_-18px_rgba(15,36,27,0.08)]">
               <div>
-                <span className="block font-mono text-[10px] font-medium uppercase tracking-[0.16em] text-[#2D6A4F]">
+                <span className="block font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-[#1B4332]">
                   Company Name
                 </span>
                 <p className="mt-1 font-serif text-base font-semibold text-[#0F241B]">
@@ -96,9 +96,9 @@ export function ContactSection({ selectedInterest }: ContactSectionProps) {
               </div>
 
               <div className="flex items-start gap-3 pt-3.5 border-t border-[#1B4332]/12">
-                <MapPin className="h-4 w-4 text-[#2D6A4F] shrink-0 mt-1" />
+                <MapPin className="h-4 w-4 text-[#1B4332] shrink-0 mt-1" aria-hidden="true" />
                 <div>
-                  <span className="block font-mono text-[10px] font-medium uppercase tracking-[0.16em] text-[#2D6A4F]">
+                  <span className="block font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-[#1B4332]">
                     Office Address
                   </span>
                   <p className="mt-1 text-sm font-medium text-[#0F241B]">
@@ -108,16 +108,16 @@ export function ContactSection({ selectedInterest }: ContactSectionProps) {
               </div>
 
               <div className="flex items-start gap-3 pt-3.5 border-t border-[#1B4332]/12">
-                <Phone className="h-4 w-4 text-[#2D6A4F] shrink-0 mt-1" />
+                <Phone className="h-4 w-4 text-[#1B4332] shrink-0 mt-1" aria-hidden="true" />
                 <div>
-                  <span className="block font-mono text-[10px] font-medium uppercase tracking-[0.16em] text-[#2D6A4F] mb-1.5">
+                  <span className="block font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-[#1B4332] mb-1.5">
                     Phone / WhatsApp Desk
                   </span>
                   <div className="flex flex-col space-y-1.5 text-sm font-medium text-[#0F241B]">
                     <div className="flex flex-wrap items-center gap-2">
                       <a
                         href="tel:+916282844739"
-                        className="hover:text-[#2D6A4F] transition-colors"
+                        className="hover:text-[#1B4332] transition-colors"
                       >
                         +91 6282 844 739
                       </a>
@@ -125,36 +125,37 @@ export function ContactSection({ selectedInterest }: ContactSectionProps) {
                         href="https://wa.me/916282844739"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center rounded-full bg-[#EBF7F0] border border-[#2D6A4F]/25 px-2.5 py-0.5 font-mono text-[10px] font-semibold text-[#2D6A4F] hover:bg-[#163828] hover:text-white transition-colors"
+                        aria-label="Chat on WhatsApp with +91 6282 844 739"
+                        className="inline-flex items-center rounded-full bg-[#EBF7F0] border border-[#1B4332]/25 px-2.5 py-0.5 font-mono text-[10px] font-semibold text-[#1B4332] hover:bg-[#163828] hover:text-white transition-colors"
                       >
                         WhatsApp
                       </a>
                     </div>
                     <a
                       href="tel:+916282844608"
-                      className="hover:text-[#2D6A4F] transition-colors"
+                      className="hover:text-[#1B4332] transition-colors"
                     >
                       +91 6282 844 608
                     </a>
                     <a
                       href="tel:+919895357800"
-                      className="hover:text-[#2D6A4F] transition-colors"
+                      className="hover:text-[#1B4332] transition-colors"
                     >
                       +91 9895357800
                     </a>
                     <a
                       href="tel:+917591990999"
-                      className="hover:text-[#2D6A4F] transition-colors"
+                      className="hover:text-[#1B4332] transition-colors"
                     >
                       +91 7591990999
                     </a>
                   </div>
 
                   <div className="mt-2.5 inline-flex items-center gap-2 text-sm">
-                    <Mail className="h-3.5 w-3.5 text-[#2D6A4F] shrink-0" />
+                    <Mail className="h-3.5 w-3.5 text-[#1B4332] shrink-0" aria-hidden="true" />
                     <a
                       href={`mailto:${CONTACT_INFO.email}`}
-                      className="font-medium text-[#0F241B] hover:text-[#2D6A4F] transition-colors break-all"
+                      className="font-medium text-[#0F241B] hover:text-[#1B4332] transition-colors break-all"
                     >
                       {CONTACT_INFO.email}
                     </a>
@@ -175,11 +176,11 @@ export function ContactSection({ selectedInterest }: ContactSectionProps) {
                   <h3 className="font-serif text-2xl font-medium text-[#0F241B]">
                     Plot &amp; Home Construction Enquiry
                   </h3>
-                  <p className="text-xs text-[#0F241B]/65">
+                  <p className="text-xs text-[#0F241B]/80">
                     Sends directly to +91 6282 844 739 on WhatsApp
                   </p>
                 </div>
-                <MessageSquareShare className="h-5 w-5 text-[#2D6A4F]" />
+                <MessageSquareShare className="h-5 w-5 text-[#1B4332]" aria-hidden="true" />
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -291,7 +292,7 @@ export function ContactSection({ selectedInterest }: ContactSectionProps) {
                     href={generatedLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-mono font-semibold text-[#2D6A4F] underline decoration-[#2D6A4F] underline-offset-4"
+                    className="font-mono font-semibold text-[#1B4332] underline decoration-[#1B4332] underline-offset-4"
                   >
                     Open WhatsApp Chat
                   </a>

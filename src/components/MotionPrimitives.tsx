@@ -185,16 +185,16 @@ export function BlueprintElevationStrip() {
       className="relative overflow-hidden border-t border-[#1B4332]/12 bg-[#EBF7F0]/75 py-7"
     >
       <div ref={trackRef} className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-wrap items-center justify-between gap-2 text-[10px] font-mono uppercase tracking-[0.18em] text-[#0F241B]/65 mb-3">
+        <div className="flex flex-wrap items-center justify-between gap-2 text-[10px] font-mono uppercase tracking-[0.18em] text-[#0F241B]/85 mb-3">
           <span>MODERN RESIDENTIAL ELEVATION</span>
-          <span className="text-[#2D6A4F] font-medium">PALAKKAD • 75-PLOT GATED ENCLAVE</span>
+          <span className="text-[#1B4332] font-semibold">PALAKKAD • 75-PLOT GATED ENCLAVE</span>
         </div>
 
         <svg
           viewBox="0 0 1200 130"
           className="w-full h-auto text-[#1B4332]"
           fill="none"
-          aria-label="Architectural blueprint elevation line art"
+          aria-hidden="true"
         >
           <line x1="20" y1="114" x2="1180" y2="114" stroke="#1B4332" strokeOpacity="0.18" strokeWidth="1" />
           <line x1="90" y1="106" x2="1110" y2="106" stroke="#1B4332" strokeOpacity="0.4" strokeWidth="1.2" />

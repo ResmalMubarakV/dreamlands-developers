@@ -15,7 +15,7 @@ export function PlotsSection({ onSelectInterest }: PlotsSectionProps) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-end mb-10 sm:mb-12">
           <div className="lg:col-span-7 space-y-3">
-            <span className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-[#2D6A4F]">
+            <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[#1B4332]">
               02 / Gated Community &amp; Plot Highlights
             </span>
             <SplitLineHeading
@@ -26,7 +26,7 @@ export function PlotsSection({ onSelectInterest }: PlotsSectionProps) {
           </div>
 
           <div className="lg:col-span-5">
-            <p className="text-[clamp(0.95rem,1.05vw,1.1rem)] leading-relaxed text-[#0F241B]/75">
+            <p className="text-[clamp(0.95rem,1.05vw,1.1rem)] leading-relaxed text-[#0F241B]/85">
               Starting at 6 Lakh / cent across 75 gated plots in Palakkad, backed by up to 90%
               bank loan eligibility and ready utility infrastructure.
             </p>
@@ -40,14 +40,14 @@ export function PlotsSection({ onSelectInterest }: PlotsSectionProps) {
               className="rounded-xl sm:rounded-2xl border border-[#1B4332]/12 bg-[#EBF7F0]/75 p-5 sm:p-6 flex flex-col justify-between shadow-[0_12px_32px_-18px_rgba(15,36,27,0.08)]"
             >
               <div>
-                <span className="block font-mono text-[10.5px] uppercase tracking-[0.16em] text-[#2D6A4F]">
+                <span className="block font-mono text-[10.5px] font-semibold uppercase tracking-[0.16em] text-[#1B4332]">
                   {item.label}
                 </span>
                 <p className="mt-2 font-serif text-2xl sm:text-3xl font-semibold text-[#0F241B]">
                   {item.value}
                 </p>
               </div>
-              <p className="mt-4 pt-3.5 border-t border-[#1B4332]/10 text-sm leading-relaxed text-[#0F241B]/75">
+              <p className="mt-4 pt-3.5 border-t border-[#1B4332]/10 text-sm leading-relaxed text-[#0F241B]/85">
                 {item.detail}
               </p>
             </article>
@@ -64,7 +64,7 @@ export function PlotsSection({ onSelectInterest }: PlotsSectionProps) {
             className="min-h-[44px] rounded-full bg-[#163828] px-6 py-3 text-xs font-semibold tracking-wide text-white hover:bg-[#22523B] shrink-0"
           >
             Enquire About Plots
-            <ArrowUpRight className="ml-1.5 h-3.5 w-3.5" />
+            <ArrowUpRight className="ml-1.5 h-3.5 w-3.5" aria-hidden="true" />
           </MagneticButton>
         </div>
       </div>

@@ -20,7 +20,7 @@ export function AmenitiesSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-end mb-10 sm:mb-12">
           <div className="lg:col-span-7 space-y-3">
-            <span className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-[#2D6A4F]">
+            <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[#1B4332]">
               03 / Community Infrastructure &amp; Amenities
             </span>
             <SplitLineHeading
@@ -31,7 +31,7 @@ export function AmenitiesSection() {
           </div>
 
           <div className="lg:col-span-5">
-            <p className="text-[clamp(0.95rem,1.05vw,1.1rem)] leading-relaxed text-[#0F241B]/75">
+            <p className="text-[clamp(0.95rem,1.05vw,1.1rem)] leading-relaxed text-[#0F241B]/85">
               Every essential community facility—wide paved roads, storm drainage, water &amp; KSEB
               connections, solar street lights, and round-the-clock security—is thoughtfully provided.
             </p>
@@ -48,18 +48,18 @@ export function AmenitiesSection() {
               >
                 <div>
                   <div className="flex items-center justify-between pb-3.5 sm:pb-4 mb-4 border-b border-[#1B4332]/12">
-                    <span className="font-mono text-[10.5px] font-medium uppercase tracking-[0.16em] text-[#2D6A4F]">
+                    <span className="font-mono text-[10.5px] font-semibold uppercase tracking-[0.16em] text-[#1B4332]">
                       AMENITY / {item.code}
                     </span>
-                    <div className="h-9 w-9 rounded-lg border border-[#1B4332]/12 bg-[#F4FAF6] flex items-center justify-center text-[#2D6A4F]">
-                      <Icon className="h-4 w-4" />
+                    <div className="h-9 w-9 rounded-lg border border-[#1B4332]/12 bg-[#F4FAF6] flex items-center justify-center text-[#1B4332]">
+                      <Icon className="h-4 w-4" aria-hidden="true" />
                     </div>
                   </div>
 
                   <h3 className="font-serif text-xl sm:text-2xl font-medium leading-snug text-[#0F241B] mb-2">
                     {item.title}
                   </h3>
-                  <p className="text-[clamp(0.95rem,1.05vw,1.1rem)] leading-relaxed text-[#0F241B]/75">
+                  <p className="text-[clamp(0.95rem,1.05vw,1.1rem)] leading-relaxed text-[#0F241B]/85">
                     {item.description}
                   </p>
                 </div>
