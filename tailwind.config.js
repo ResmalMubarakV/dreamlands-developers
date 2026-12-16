@@ -12,9 +12,9 @@ export default {
         teakbronze: "#9C6B3E",
       },
       fontFamily: {
-        serif: ['"Playfair Display"', "Georgia", "serif"],
-        sans: ['"Plus Jakarta Sans"', "system-ui", "sans-serif"],
-        mono: ['"JetBrains Mono"', "monospace"],
+        serif: ['"Playfair Display"', '"Playfair Display Fallback"', "Georgia", "serif"],
+        sans: ['"Plus Jakarta Sans"', '"Plus Jakarta Sans Fallback"', "system-ui", "sans-serif"],
+        mono: ['"JetBrains Mono"', '"JetBrains Mono Fallback"', "monospace"],
       },
     },
   },

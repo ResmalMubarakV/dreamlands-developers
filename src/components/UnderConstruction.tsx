@@ -9,18 +9,15 @@ export function UnderConstruction() {
       }}
     >
       <div className="w-full max-w-lg mx-auto flex flex-col items-center">
-        <picture>
-          <source srcSet="/Logo-Developers.webp" type="image/webp" />
-          <img
-            src="/Logo-Developers.png"
-            alt="Pathamnumber Dreamland Developers Private Limited"
-            width={81}
-            height={80}
-            decoding="sync"
-            {...({ fetchpriority: "high" } as Record<string, string>)}
-            className="h-16 sm:h-20 w-auto object-contain"
-          />
-        </picture>
+        <img
+          src="/Logo-Developers.webp"
+          alt="Pathamnumber Dreamland Developers Private Limited"
+          width={81}
+          height={80}
+          decoding="sync"
+          {...({ fetchpriority: "high" } as Record<string, string>)}
+          className="h-16 sm:h-20 w-auto object-contain"
+        />
 
         <div className="mt-6 flex flex-col items-center">
           <span className="font-mono text-[10px] sm:text-[11px] font-semibold tracking-[0.28em] uppercase text-[#1B4332] leading-none">

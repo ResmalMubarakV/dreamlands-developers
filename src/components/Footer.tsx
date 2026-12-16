@@ -9,18 +9,15 @@ export function Footer() {
           {/* Column 1: Brand & Office */}
           <div className="md:col-span-5 space-y-3.5">
             <div className="flex items-center gap-3">
-              <picture className="shrink-0">
-                <source srcSet="/Logo-Developers.webp" type="image/webp" />
-                <img
-                  src="/Logo-Developers.png"
-                  alt="Dreamland Developers logo"
-                  width={49}
-                  height={48}
-                  loading="lazy"
-                  decoding="async"
-                  className="h-10 sm:h-12 w-auto object-contain shrink-0"
-                />
-              </picture>
+              <img
+                src="/Logo-Developers.webp"
+                alt="Dreamland Developers logo"
+                width={49}
+                height={48}
+                loading="lazy"
+                decoding="async"
+                className="h-10 sm:h-12 w-auto object-contain shrink-0"
+              />
               <div>
                 <span className="block font-mono text-[9.5px] font-semibold tracking-[0.26em] uppercase text-[#1B4332] leading-tight">
                   PATHAMNUMBER

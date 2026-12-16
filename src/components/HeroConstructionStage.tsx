@@ -1,9 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ArchitecturalPlanCanvas } from "./ArchitecturalPlanCanvas";
-
-gsap.registerPlugin(ScrollTrigger);
 
 const STAGES = [
   { range: [0, 0.2], code: "STAGE 01", label: "01 — Master Plot Layout" },
@@ -38,36 +34,48 @@ export function HeroConstructionStage() {
     section.addEventListener("mousemove", onPointerMove);
     section.addEventListener("mouseleave", onPointerLeave);
 
-    const proxy = { value: 0 };
-    const ctx = gsap.context(() => {
-      gsap.to(proxy, {
-        value: 1,
-        ease: "none",
-        scrollTrigger: {
-          id: "hero-biophilic-plan",
-          trigger: section,
-          start: "top top",
-          end: "+=320%",
-          pin: true,
-          scrub: 1.2,
-          anticipatePin: 1,
-          invalidateOnRefresh: true,
-          onUpdate: (self) => {
-            const p = self.progress;
-            progressRef.current = p;
-            setPct(Math.round(p * 100));
+    let cancelled = false;
+    let ctx: { revert: () => void } | undefined;
 
-            const found = STAGES.findIndex((s) => p >= s.range[0] && p < s.range[1]);
-            setStageIdx(found === -1 ? STAGES.length - 1 : found);
-          },
-        },
-      });
-    }, section);
+    Promise.all([import("gsap"), import("gsap/ScrollTrigger")]).then(
+      ([{ default: gsap }, { ScrollTrigger }]) => {
+        if (cancelled) return;
+        gsap.registerPlugin(ScrollTrigger);
+        ScrollTrigger.config({ ignoreMobileResize: true });
+
+        const proxy = { value: 0 };
+        ctx = gsap.context(() => {
+          gsap.to(proxy, {
+            value: 1,
+            ease: "none",
+            scrollTrigger: {
+              id: "hero-biophilic-plan",
+              trigger: section,
+              start: "top top",
+              end: "+=320%",
+              pin: true,
+              scrub: 1.2,
+              anticipatePin: 1,
+              invalidateOnRefresh: true,
+              onUpdate: (self) => {
+                const p = self.progress;
+                progressRef.current = p;
+                setPct(Math.round(p * 100));
+
+                const found = STAGES.findIndex((s) => p >= s.range[0] && p < s.range[1]);
+                setStageIdx(found === -1 ? STAGES.length - 1 : found);
+              },
+            },
+          });
+        }, section);
+      }
+    );
 
     return () => {
+      cancelled = true;
       section.removeEventListener("mousemove", onPointerMove);
       section.removeEventListener("mouseleave", onPointerLeave);
-      ctx.revert();
+      ctx?.revert();
     };
   }, []);
 
@@ -107,17 +115,23 @@ export function HeroConstructionStage() {
         </div>
 
         {/* Borderless Editorial Hero Typography + Minimal Hairline Progress Bar */}
-        <div className="shrink-0 w-full max-w-2xl mx-auto lg:mx-0 lg:order-1 lg:col-span-5">
+        <div className="shrink-0 w-full max-w-2xl mx-auto lg:mx-0 lg:order-1 lg:col-span-5 opacity-100 transform-none">
           <p className="font-mono text-[10px] sm:text-xs font-semibold tracking-[0.22em] uppercase text-[#1B4332]">
             PALAKKAD, KERALA • GATED VILLA PLOTS &amp; HOME BUILDERS
           </p>
 
-          <h1 className="font-serif text-[clamp(2rem,4.4vw,3.85rem)] font-medium leading-[1.08] tracking-[-0.02em] text-[#0F241B] mt-2">
+          <h1
+            className="font-serif text-[clamp(2rem,4.4vw,3.85rem)] font-medium leading-[1.08] tracking-[-0.02em] text-[#0F241B] mt-2 opacity-100"
+            style={{ opacity: 1, transform: "none" }}
+          >
             Thoughtful Living, <span className="italic text-[#1B4332]">Built</span> for Modern
             Families.
           </h1>
 
-          <p className="text-[clamp(0.92rem,1.05vw,1.08rem)] text-[#0F241B]/85 max-w-md leading-relaxed mt-3">
+          <p
+            className="text-[clamp(0.92rem,1.05vw,1.08rem)] text-[#0F241B]/85 max-w-md leading-relaxed mt-3 opacity-100"
+            style={{ opacity: 1, transform: "none" }}
+          >
             Premium 75-plot gated community in Palakkad starting at 6 Lakh / cent with up to 90%
             loan assistance, wide tar roads, and turnkey home construction.
           </p>
